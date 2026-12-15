@@ -5,7 +5,7 @@
 <p>
 <a href="#install"><img src="https://img.shields.io/badge/Claude-Plugin-da7756" alt="Claude Plugin"></a>
 <a href="#chatgpt-web-desktop-mobile"><img src="https://img.shields.io/badge/ChatGPT%20%7C%20Codex-Plugin-000000" alt="ChatGPT and Codex Plugin"></a>
-<a href="#layout"><img src="https://img.shields.io/badge/version-0.3.0-blue" alt="version 0.3.0"></a>
+<a href="#layout"><img src="https://img.shields.io/badge/version-0.3.1-blue" alt="version 0.3.1"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="License: MIT"></a>
 </p>
 
@@ -130,7 +130,7 @@ claude/                           Claude plugin: .claude-plugin/plugin.json, .mc
 codex/                            OpenAI portable plugin: plugin.json, mcp.json, assets/
 ```
 
-Version `0.3.0` is set in five places: `claude/.claude-plugin/plugin.json`,
+Version `0.3.1` is set in five places: `claude/.claude-plugin/plugin.json`,
 `.claude-plugin/marketplace.json`, `codex/plugin.json`, `.agents/plugins/marketplace.json` and the
 version badge at the top of this README. Change them together.
 
