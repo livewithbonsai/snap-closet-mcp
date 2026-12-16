@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "snap-closet",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Your Snap Closet wardrobe in the conversation: search and show the garments you own, add new ones from photos, put together, plan and record outfits, check how balanced your closet is, and save outfit inspiration you find elsewhere and recreate it from your own clothes.",
   "author": {
     "name": "rikucherry1993",

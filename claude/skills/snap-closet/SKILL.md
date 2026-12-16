@@ -4,7 +4,7 @@ description: Use the Snap Closet connector for the user's own wardrobe. Use when
 ---
 
 Snap Closet holds what this user actually owns: the garments they added and their saved, planned
-and worn outfits. The tools come from the Snap Closet connector (`https://mcp.snap-closet.com/mcp`).
+and worn outfits. The tools come from the Snap Closet connector that this plugin adds.
 If no `closet_*` tool is available, ask the user to connect Snap Closet from this plugin's
 Connectors tab and sign in.
 
@@ -22,7 +22,7 @@ Connectors tab and sign in.
 - A picture the user shares is either a garment they own (`closet_add_items`) or an outfit idea
   to keep (`closet_save_inspiration`, the app's inspiration clipboard). When the user has not said
   which, ask before calling either. Never save on your own initiative.
-- To keep an inspiration from a link, call `closet_save_inspiration` with `image_url` (the https
+- To keep an inspiration from a link, call `closet_save_inspiration` with `image_url` (a direct
   link to the picture; for a page link the server keeps only its cover image). For a picture in
   the conversation or on the user's device, call `closet_upload_link` with purpose `inspiration`,
   let the user pick it in the upload box, then call `closet_save_inspiration` with the
